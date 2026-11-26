@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "Jimmy",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "AetherSmp-kpko.aternos.me:49813",
+    "port": 49813,
     "version": "",
     "try-creative": false
   },
